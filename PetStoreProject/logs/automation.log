@@ -1,0 +1,36 @@
+2026-03-24 14:04:16 INFO  UserTest - ========== SETUP STARTED ==========
+2026-03-24 14:04:16 INFO  UserTest - Generated User Payload: api.payload.User@193eb1ba
+2026-03-24 14:04:16 INFO  UserTest - ========== SETUP COMPLETED ==========
+2026-03-24 14:04:16 INFO  UserTest - ========== CREATE USER TEST ==========
+2026-03-24 14:04:20 INFO  UserTest - Response Code: 200
+2026-03-24 14:04:20 INFO  UserTest - ========== USER CREATED SUCCESSFULLY ==========
+2026-03-24 14:04:20 INFO  UserTest - ========== GET USER TEST ==========
+2026-03-24 14:04:21 INFO  UserTest - Response Code: 200
+2026-03-24 14:04:21 INFO  UserTest - ========== USER FETCHED SUCCESSFULLY ==========
+2026-03-24 14:04:21 INFO  UserTest - ========== UPDATE USER TEST ==========
+2026-03-24 14:04:21 INFO  UserTest - Updated Payload: api.payload.User@193eb1ba
+2026-03-24 14:04:23 INFO  UserTest - Update Response Code: 200
+2026-03-24 14:04:23 INFO  UserTest - ========== VERIFY UPDATED USER ==========
+2026-03-24 14:04:25 INFO  UserTest - Fetch After Update Code: 200
+2026-03-24 14:04:25 INFO  UserTest - ========== USER UPDATED SUCCESSFULLY ==========
+2026-03-24 14:04:25 INFO  UserTest - ========== DELETE USER TEST ==========
+2026-03-24 14:04:26 INFO  UserTest - Delete Response Code: 200
+2026-03-24 14:04:26 INFO  UserTest - ========== USER DELETED SUCCESSFULLY ==========
+2026-03-24 14:06:23 INFO  UserTest - ========== SETUP STARTED ==========
+2026-03-24 14:06:23 INFO  UserTest - Generated User Payload: api.payload.User@2be818da
+2026-03-24 14:06:23 INFO  UserTest - ========== SETUP COMPLETED ==========
+2026-03-24 14:06:23 INFO  UserTest - ========== CREATE USER TEST ==========
+2026-03-24 14:06:28 INFO  UserTest - Response Code: 200
+2026-03-24 14:06:28 INFO  UserTest - ========== USER CREATED SUCCESSFULLY ==========
+2026-03-24 14:06:28 INFO  UserTest - ========== GET USER TEST ==========
+2026-03-24 14:06:29 INFO  UserTest - Response Code: 200
+2026-03-24 14:06:29 INFO  UserTest - ========== USER FETCHED SUCCESSFULLY ==========
+2026-03-24 14:06:29 INFO  UserTest - ========== UPDATE USER TEST ==========
+2026-03-24 14:06:29 INFO  UserTest - Updated Payload: api.payload.User@2be818da
+2026-03-24 14:06:30 INFO  UserTest - Update Response Code: 200
+2026-03-24 14:06:30 INFO  UserTest - ========== VERIFY UPDATED USER ==========
+2026-03-24 14:06:33 INFO  UserTest - Fetch After Update Code: 200
+2026-03-24 14:06:33 INFO  UserTest - ========== USER UPDATED SUCCESSFULLY ==========
+2026-03-24 14:06:33 INFO  UserTest - ========== DELETE USER TEST ==========
+2026-03-24 14:06:33 INFO  UserTest - Delete Response Code: 200
+2026-03-24 14:06:33 INFO  UserTest - ========== USER DELETED SUCCESSFULLY ==========
